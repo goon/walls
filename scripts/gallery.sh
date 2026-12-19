@@ -13,9 +13,7 @@ unset IFS
 {
   echo '# walls'
   echo
-  echo 'My wallpaper collection.'
-  echo
-  echo '## Installation'
+  echo '## Install'
   echo
   echo 'Download to `~/Pictures/walls`:'
   echo
@@ -23,19 +21,13 @@ unset IFS
   echo 'curl -fsSL https://raw.githubusercontent.com/goon/walls/main/install.sh | bash'
   echo '```'
   echo
-  echo 'For a different folder:'
-  echo
-  echo '```bash'
-  echo 'curl -fsSL https://raw.githubusercontent.com/goon/walls/main/install.sh | bash -s -- ~/Pictures/Custom'
-  echo '```'
-  echo
-  echo 'For Home Manager, add the flake input:'
+  echo 'Home Manager — add the flake input:'
   echo
   echo '```nix'
   echo 'walls.url = "github:goon/walls";'
   echo '```'
   echo
-  echo 'Import the module and turn it on (`inputs` needs to be in scope):'
+  echo 'Import the module and enable it — `inputs` needs to be in scope:'
   echo
   echo '```nix'
   echo '{ ... }: {'
@@ -45,7 +37,7 @@ unset IFS
   echo '}'
   echo '```'
   echo
-  echo 'Originals stay untouched in the Nix store; existing files in the target folder are kept by `install.sh`.'
+  echo 'Originals stay untouched in the store; existing files in the target folder are kept by `install.sh`.'
   echo
   echo '## Gallery'
   echo
